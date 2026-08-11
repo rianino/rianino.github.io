@@ -1,7 +1,7 @@
 ---
 title: "O lado digital das fábricas"
 description: ""
-publishedAt: 2026-08-10
+publishedAt: 2026-08-11
 tags: []
 ---
 
